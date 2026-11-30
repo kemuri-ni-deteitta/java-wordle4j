@@ -1,12 +1,24 @@
 <div align="center">
 
-# Wordle на Java
+# 🟩 Wordle4J
 
-**Консольная игра в слова с автоматическим подбором ответов**
+### Консольная игра Wordle на Java
 
-`Java 21` · `JUnit 5` · `Java Collections Framework` · `UTF-8` · `CLI`
+**Угадай русское слово за 6 попыток — или доверь следующий ход компьютеру.**
 
-Учебный проект, в котором реализованы игровая логика Wordle, работа с текстовым словарём, проверка пользовательского ввода и алгоритм подсказок на основе истории попыток.
+<p>
+  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/JUnit-5.4.2-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5.4.2" />
+  <img src="https://img.shields.io/badge/Interface-CLI-35495E?style=for-the-badge&logo=gnubash&logoColor=white" alt="CLI" />
+  <img src="https://img.shields.io/badge/Encoding-UTF--8-6C63FF?style=for-the-badge" alt="UTF-8" />
+</p>
+
+**🎯 5 букв** &nbsp;·&nbsp; **🎲 6 попыток** &nbsp;·&nbsp; **🤖 Автоподбор** &nbsp;·&nbsp; **🧪 42 JUnit-теста**
+
+Игра с проверкой слов по русскому словарю, подсказками `+` / `^` / `-` и алгоритмом,
+который подбирает следующие варианты по истории предыдущих ходов.
+
+**[Как играть](#как-играть)** · **[Архитектура](#архитектура)** · **[Технологии](#технологии-и-инструменты)** · **[Тестирование](#тестирование)** · **[Запуск](#запуск-проекта)**
 
 </div>
 
